@@ -1,0 +1,8 @@
+.build/
+.gradle/
+.kotlin/
+.idea/
+local.properties
+**/build/
+# Never commit real configuration or identity files.
+demo-config.json

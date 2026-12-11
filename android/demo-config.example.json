@@ -1,0 +1,7 @@
+{
+  "clientAuthKey": "tskey-auth-REPLACE_WITH_CLIENT_KEY",
+  "serverURLs": [
+    "https://hb.example.ts.net/api/count",
+    "https://vapor.example.ts.net/api/count"
+  ]
+}

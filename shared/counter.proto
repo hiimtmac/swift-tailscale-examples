@@ -1,0 +1,13 @@
+// The demo servers' sync service. Counter.grpc.swift is generated from this
+// shape by swift-tailscale-grpc/Validation/CodeGeneration (`Generate --demo-counter`).
+syntax = "proto3";
+package demo;
+import "google/protobuf/empty.proto";
+import "google/protobuf/wrappers.proto";
+
+service Counter {
+  // Returns the server's current count.
+  rpc Get(google.protobuf.Empty) returns (google.protobuf.Int64Value);
+  // Replaces the server's count with a nonnegative value and returns it.
+  rpc Set(google.protobuf.Int64Value) returns (google.protobuf.Int64Value);
+}
