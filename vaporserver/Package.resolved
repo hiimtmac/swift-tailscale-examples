@@ -1,5 +1,5 @@
 {
-  "originHash" : "02ae4dee420e871a86a9a1ab0bbd74a742cb8d895cf023838827f6c94bf4fc43",
+  "originHash" : "7f6954d5b099210af8790e793cfd8e303a435d32ec8f77b0a47281e442e4f1b7",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -273,8 +273,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-serialization.git",
       "state" : {
-        "revision" : "21eebe8f98f294195d1cb7e183b49679a2702ae0",
-        "version" : "0.1.4"
+        "revision" : "f6eea4620524fc639bc9d139a03892f0d7391fb9",
+        "version" : "0.1.5"
       }
     },
     {
@@ -319,7 +319,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
         "branch" : "main",
-        "revision" : "2b2d93780ccdc6a8822315047f4edbc1e0870efe"
+        "revision" : "c5d619a90e2bd5b703844ef9de96f22b71cbd45d"
       }
     },
     {
@@ -328,7 +328,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-grpc.git",
       "state" : {
         "branch" : "main",
-        "revision" : "18a27a9023d0abcf5bdc35a8ad4ebe738253c014"
+        "revision" : "eaf9d4d4e6ca44f40862314e2e39906ccb7da979"
       }
     },
     {
@@ -337,7 +337,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git",
       "state" : {
         "branch" : "main",
-        "revision" : "ff420fb3c4d5cccb48ae56391b283109965e75de"
+        "revision" : "03de66d4d838a468b35fd78a72b09611412a1ee2"
       }
     },
     {
@@ -346,7 +346,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-ssh.git",
       "state" : {
         "branch" : "main",
-        "revision" : "f62124f71fec6e510c412efd845538e9c309726e"
+        "revision" : "231ac2da97013986cbb6b7a8cb499972a4d50bce"
       }
     },
     {
@@ -354,7 +354,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-tailscale-vapor.git",
       "state" : {
-        "revision" : "9ab4f97b4f9f9d0d62e8243c1acb5f0fdc8d32e7"
+        "revision" : "fb56717d13d0c972a496c1799fba0095068419aa"
       }
     },
     {

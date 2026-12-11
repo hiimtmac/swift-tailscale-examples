@@ -22,7 +22,7 @@ let package = Package(
 		// Pinned with the Vapor forks below; see that adapter's README.
 		.package(
 			url: "https://github.com/hiimtmac/swift-tailscale-vapor.git",
-			revision: "9ab4f97b4f9f9d0d62e8243c1acb5f0fdc8d32e7"
+			revision: "fb56717d13d0c972a496c1799fba0095068419aa"
 		),
 		.package(url: "https://github.com/apple/swift-argument-parser.git", exact: "1.8.2"),
 		.package(name: "TailnetDemoSupport", path: "../shared"),

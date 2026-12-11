@@ -130,8 +130,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-serialization.git",
       "state" : {
-        "revision" : "21eebe8f98f294195d1cb7e183b49679a2702ae0",
-        "version" : "0.1.4"
+        "revision" : "f6eea4620524fc639bc9d139a03892f0d7391fb9",
+        "version" : "0.1.5"
       }
     },
     {
@@ -158,7 +158,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
         "branch" : "main",
-        "revision" : "2b2d93780ccdc6a8822315047f4edbc1e0870efe"
+        "revision" : "c5d619a90e2bd5b703844ef9de96f22b71cbd45d"
       }
     },
     {
@@ -167,7 +167,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-browser.git",
       "state" : {
         "branch" : "main",
-        "revision" : "f01a5d5a165a9e16f6f1faae7bd236b8bae1c6b1"
+        "revision" : "1588a762ab66769381fb3caca4c50cc210b7be90"
       }
     }
   ],

@@ -195,8 +195,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-serialization.git",
       "state" : {
-        "revision" : "21eebe8f98f294195d1cb7e183b49679a2702ae0",
-        "version" : "0.1.4"
+        "revision" : "f6eea4620524fc639bc9d139a03892f0d7391fb9",
+        "version" : "0.1.5"
       }
     },
     {
@@ -241,7 +241,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
         "branch" : "main",
-        "revision" : "2b2d93780ccdc6a8822315047f4edbc1e0870efe"
+        "revision" : "c5d619a90e2bd5b703844ef9de96f22b71cbd45d"
       }
     },
     {
@@ -250,7 +250,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-async-http-client.git",
       "state" : {
         "branch" : "main",
-        "revision" : "c8b15f723cf4b6d9e3baae3c281678fbd038d142"
+        "revision" : "3b64a890e281b558ca5906b18d3cf67c55463472"
       }
     },
     {
@@ -259,7 +259,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git",
       "state" : {
         "branch" : "main",
-        "revision" : "ff420fb3c4d5cccb48ae56391b283109965e75de"
+        "revision" : "03de66d4d838a468b35fd78a72b09611412a1ee2"
       }
     }
   ],
