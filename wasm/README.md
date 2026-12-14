@@ -12,7 +12,7 @@ The packaged `.wasm` and JavaScript are browser artifacts, independent of the bu
 
 `swift package … js` invokes JavaScriptKit's `PackageToJS` command plugin and produces the complete browser package. Ordinary `swift build` is insufficient for serving the app. The browser adapter uses Swift host adapters with JavaScriptKit and needs no BridgeJS import-generation plugin or handwritten JavaScript. The consumer still owns its exported app bindings and runtime packaging. See the [browser product](../../swift-tailscale-browser/Sources/TailscaleBrowser/TailscaleBrowser.docc/BrowserGettingStarted.md#add-the-dependency).
 
-The current build passes live demo acceptance and is 23.68 MB after stripping debug/name sections. Removing WebAPIKit reduced it from 26.31 MB; the earlier upstream-WebAPIKit build was 67.3 MB. The unmodified pinned NIOHTTP2/NIOSSL releases still cannot build for Wasm, so this consumer selects the provider forks described below.
+The current build passes live demo acceptance and is 23.68 MB after stripping debug/name sections. Removing WebAPIKit reduced it from 26.31 MB; the earlier upstream-WebAPIKit build was 67.3 MB. The unmodified NIOSSL release still cannot build for Wasm, so this consumer selects the provider fork described below.
 
 ## Build from source
 
@@ -24,6 +24,8 @@ The consumer's `Package.swift` selects the reviewed Wasm providers:
 | --- | --- |
 | `apple/swift-nio` | `from: "2.106.0"` (2.105.3 added the WASI guard; 2.106.0 is the security floor, and the lockfile pins it) |
 | `hiimtmac/swift-nio-ssl` | revision `a2634efc91f6cf18f31a2c1360ed1534a9384994` |
+
+This demo follows the browser adapter's `main` because it is developed together with the adapter, and its tracked `Package.resolved` records the adapter and fork revisions that were tested together. An application should not copy that requirement: as the [browser README](../../swift-tailscale-browser/README.md#pin-a-revision) explains, pin the adapter to the exact revision you tested, with the provider pins from that revision, and move them together. Updating this demo's lockfile can separate the pair, so resolve only together with a fork pin change.
 
 The consumer-local `.swiftpm/configuration/mirrors.json` maps the official NIOSSL URL to the fork so transitive dependencies use the same package. Keep that file when copying demo sources. The commands below can recreate it. The main library, Hummingbird demo and iOS demo retain their official NIO dependencies. These overrides apply to this consumer workspace, not to the entire repository or every library consumer.
 
