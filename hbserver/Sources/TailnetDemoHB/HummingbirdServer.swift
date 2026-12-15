@@ -12,47 +12,20 @@ import TailscaleHummingbird
 enum HummingbirdServer: DemoServer {
 	static let hostname = "hb"
 
+	/// A Hummingbird `Application` on the node's IPv4 and IPv6 addresses. Its
+	/// server waits for the first certificate before listening.
 	static func httpsService(_ context: DemoServerContext) throws(any Error) -> any Service {
-		let responder = CounterRoutes(counter: context.counter).router().buildResponder()
-		return try DemoHTTPSService(
-			context: context,
-			handler: HTTPConnectionHandler(responder: responder, transportSecurity: .managed(context.certificate))
+		let dnsName = context.dnsName
+		return try Application(
+			router: CounterRoutes(counter: context.counter).router(),
+			server: .tailscale(
+				node: context.node,
+				port: 443,
+				transportSecurity: .managed(context.certificate)
+			) { bound in
+				print("Serving https://\(dnsName)/api/count at \(bound.address):\(bound.port)")
+			},
+			eventLoopGroupProvider: .shared(context.loops)
 		)
-	}
-}
-
-/// Serves the Hummingbird routes on the node's IPv4 and IPv6 addresses once the first
-/// certificate exists.
-private struct DemoHTTPSService: Service {
-	let context: DemoServerContext
-	let handler: HTTPConnectionHandler
-
-	func run() async throws(any Error) {
-		do {
-			try await serve()
-		} catch {
-			// Shutdown can arrive before startup finishes, which cancels the wait.
-			if Task.isShuttingDownGracefully { return }
-			throw error
-		}
-	}
-
-	private func serve() async throws(any Error) {
-		try await cancelWhenGracefulShutdown { [context, handler] in
-			try await context.certificate.ready()
-			let endpoints = try await context.endpoints(port: 443)
-			try await withThrowingTaskGroup(of: Void.self) { tasks in
-				defer { tasks.cancelAll() }
-				for endpoint in endpoints {
-					tasks.addTask {
-						let server = HTTPServer(at: endpoint, handler: handler)
-						try await server.run(node: context.node, on: context.loops) { bound in
-							print("Serving https://\(context.dnsName)/api/count at \(bound.address):\(bound.port)")
-						}
-					}
-				}
-				_ = try await tasks.next()
-			}
-		}
 	}
 }

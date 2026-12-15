@@ -23,6 +23,10 @@ struct DemoConfiguration: Sendable {
 	/// Development aid: increments to send automatically after connecting, with
 	/// results written to Documents/demo-result.json.
 	let autoRequests: Int
+	/// Why an existing demo-config.json was not used. A missing file is not a
+	/// problem; an unreadable or invalid one is reported instead of silently
+	/// selecting the defaults.
+	let fileProblem: String?
 
 	private struct File: Decodable {
 		var clientAuthKey: String?
@@ -36,15 +40,24 @@ struct DemoConfiguration: Sendable {
 		var key = defaultClientAuthKey
 		var servers = defaultServerURLs
 		var autoRequests = 0
-		if let data = try? Data(contentsOf: file), let values = try? JSONDecoder().decode(File.self, from: data) {
+		var problem: String?
+		do {
+			let values = try JSONDecoder().decode(File.self, from: Data(contentsOf: file))
 			key = values.clientAuthKey ?? key
 			servers = values.serverURLs ?? values.serverURL.map { [$0] } ?? servers
 			autoRequests = values.autoRequests.flatMap(Int.init) ?? 0
+		} catch let error as CocoaError where error.code == .fileReadNoSuchFile {
+			// No file: the constants above apply.
+		} catch let error as DecodingError {
+			problem = "demo-config.json is not valid: \(error)"
+		} catch {
+			problem = "demo-config.json could not be read: \(error.localizedDescription)"
 		}
 		return DemoConfiguration(
 			clientAuthKey: key.hasPrefix("tskey-auth-") && !key.contains("REPLACE") ? key : nil,
 			servers: servers.compactMap(Self.validServerURL),
-			autoRequests: autoRequests
+			autoRequests: autoRequests,
+			fileProblem: problem
 		)
 	}
 

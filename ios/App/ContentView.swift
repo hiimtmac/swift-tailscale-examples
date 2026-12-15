@@ -64,6 +64,10 @@ final class DemoModel {
 	}
 
 	private func connect(until stop: StopSignal) async {
+		if let problem = configuration.fileProblem {
+			connectionStatus = problem
+			return
+		}
 		let store: DemoStore
 		do {
 			store = try DemoStore()

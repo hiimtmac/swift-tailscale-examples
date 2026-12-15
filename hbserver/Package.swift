@@ -22,7 +22,12 @@ let package = Package(
 		.package(url: "https://github.com/hiimtmac/swift-tailscale-hummingbird.git", branch: "main"),
 		.package(url: "https://github.com/apple/swift-argument-parser.git", exact: "1.8.2"),
 		.package(name: "TailnetDemoSupport", path: "../shared"),
-		.package(url: "https://github.com/hummingbird-project/hummingbird.git", exact: "2.29.0", traits: []),
+		// hummingbird#959 (custom `ServerChildChannel.server`) is on main but not yet tagged.
+		.package(
+			url: "https://github.com/hummingbird-project/hummingbird.git",
+			revision: "3be50d9eb03d2e26baca360c30c768fe561daefa",
+			traits: []
+		),
 		.package(url: "https://github.com/swift-server/swift-service-lifecycle.git", exact: "2.13.0"),
 		.package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.0"),
 	],
