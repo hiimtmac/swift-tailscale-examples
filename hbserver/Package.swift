@@ -29,7 +29,7 @@ let package = Package(
 			traits: []
 		),
 		.package(url: "https://github.com/swift-server/swift-service-lifecycle.git", exact: "2.13.0"),
-		.package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.0"),
+		.package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.1"),
 	],
 	targets: [
 		.executableTarget(

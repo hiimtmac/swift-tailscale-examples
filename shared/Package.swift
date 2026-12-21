@@ -26,13 +26,13 @@ let package = Package(
 		.package(url: "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git", branch: "main"),
 		.package(url: "https://github.com/apple/swift-argument-parser.git", exact: "1.8.2"),
 		.package(url: "https://github.com/grpc/grpc-swift-2.git", exact: "2.4.4"),
-		.package(url: "https://github.com/grpc/grpc-swift-nio-transport.git", exact: "2.13.1"),
+		.package(url: "https://github.com/grpc/grpc-swift-nio-transport.git", exact: "2.13.3"),
 		.package(url: "https://github.com/grpc/grpc-swift-protobuf.git", exact: "2.5.0"),
-		.package(url: "https://github.com/apple/swift-protobuf.git", exact: "1.41.0", traits: []),
+		.package(url: "https://github.com/apple/swift-protobuf.git", exact: "1.44.0", traits: []),
 		.package(url: "https://github.com/swift-server/swift-service-lifecycle.git", exact: "2.13.0"),
-		.package(url: "https://github.com/apple/swift-log.git", exact: "1.17.2"),
-		.package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.0"),
-		.package(url: "https://github.com/apple/swift-nio-ssl.git", exact: "2.37.6"),
+		.package(url: "https://github.com/apple/swift-log.git", exact: "1.18.0"),
+		.package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.1"),
+		.package(url: "https://github.com/apple/swift-nio-ssl.git", exact: "2.39.1"),
 		.package(
 			url: "https://github.com/hiimtmac/swift-nio-ssh.git",
 			revision: "3b88313967cc8ee318a510547c863ae5feaa3025"

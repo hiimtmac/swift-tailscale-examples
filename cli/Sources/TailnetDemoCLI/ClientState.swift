@@ -49,6 +49,7 @@ enum ClientFailure: Error, CustomStringConvertible, Sendable {
 	case notEnrolled
 	case interactiveAuthorizationRequired
 	case machineApprovalRequired
+	case keyExpired
 	case unexpectedStatus(UInt)
 	case responseTooLarge
 	case unreachable(String)
@@ -63,6 +64,7 @@ enum ClientFailure: Error, CustomStringConvertible, Sendable {
 			"The control plane requested interactive authorization; this demo uses auth keys only."
 		case .machineApprovalRequired:
 			"A tailnet administrator must approve this device before it can reach peers."
+		case .keyExpired: "The node key expired. Extend it in the admin console, or restart to register a new key."
 		case .unexpectedStatus(let status): "The server returned HTTP \(status)."
 		case .responseTooLarge: "The server's response was larger than expected."
 		case .unreachable(let server):

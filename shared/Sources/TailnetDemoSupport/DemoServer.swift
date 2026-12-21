@@ -45,6 +45,8 @@ extension TailscaleNode {
 			throw DemoFailure.interactiveAuthorizationRequired
 		case .machineApprovalRequired:
 			throw DemoFailure.machineApprovalRequired
+		case .keyExpired:
+			throw DemoFailure.keyExpired
 		}
 		_ = try await ipv4Address()
 	}

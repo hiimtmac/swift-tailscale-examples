@@ -55,6 +55,7 @@ struct DemoConnection {
 				case .authorized: break
 				case .machineApprovalRequired: throw DemoClientFailure.machineApprovalRequired
 				case .interactiveRequired: throw DemoClientFailure.interactiveAuthorizationRequired
+				case .keyExpired: throw DemoClientFailure.keyExpired
 				}
 				_ = try await node.ipv4Address()
 				if enrolling { try store.markEnrolled() }

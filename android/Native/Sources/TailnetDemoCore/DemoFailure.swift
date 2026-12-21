@@ -9,6 +9,7 @@ enum DemoFailure: Error, CustomStringConvertible, Equatable {
 	case invalidStateDirectory
 	case machineApprovalRequired
 	case interactiveAuthorizationRequired
+	case keyExpired
 
 	var description: String {
 		switch self {
@@ -19,6 +20,7 @@ enum DemoFailure: Error, CustomStringConvertible, Equatable {
 		case .invalidStateDirectory: "Supply an absolute path in the Android app's private storage."
 		case .machineApprovalRequired: "A tailnet administrator must approve this node."
 		case .interactiveAuthorizationRequired: "This demo needs an auth key; browser login is not implemented."
+		case .keyExpired: "The node key expired. Extend it in the admin console, or restart to register a new key."
 		}
 	}
 }

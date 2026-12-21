@@ -37,6 +37,7 @@ enum DemoClientFailure: Error, CustomStringConvertible, Sendable {
 	case serverURLNotConfigured
 	case interactiveAuthorizationRequired
 	case machineApprovalRequired
+	case keyExpired
 
 	var description: String {
 		switch self {
@@ -48,6 +49,7 @@ enum DemoClientFailure: Error, CustomStringConvertible, Sendable {
 			"The control plane requires authorization. This demo enrolls with an auth key."
 		case .machineApprovalRequired:
 			"A tailnet administrator must approve this device before it can reach the servers."
+		case .keyExpired: "The node key expired. Extend it in the admin console, or restart to register a new key."
 		}
 	}
 }

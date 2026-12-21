@@ -24,7 +24,7 @@ let package = Package(
 		.package(url: "https://github.com/apple/swift-argument-parser.git", exact: "1.8.2"),
 		.package(url: "https://github.com/swift-server/async-http-client.git", exact: "1.37.0"),
 		.package(url: "https://github.com/swift-server/swift-service-lifecycle.git", exact: "2.13.0"),
-		.package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.0"),
+		.package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.1"),
 	],
 	targets: [
 		.executableTarget(

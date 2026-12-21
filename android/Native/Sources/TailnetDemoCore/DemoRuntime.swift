@@ -62,6 +62,7 @@ actor DemoRuntime {
 			case .authorized: break
 			case .machineApprovalRequired: throw DemoFailure.machineApprovalRequired
 			case .interactiveRequired: throw DemoFailure.interactiveAuthorizationRequired
+			case .keyExpired: throw DemoFailure.keyExpired
 			}
 			_ = try await node.ipv4Address()
 			let endpoint = try await proxy.endpoint

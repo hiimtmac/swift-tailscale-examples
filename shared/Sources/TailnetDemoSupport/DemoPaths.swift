@@ -71,6 +71,7 @@ enum DemoFailure: Error, CustomStringConvertible, Sendable {
 	case notEnrolled
 	case interactiveAuthorizationRequired
 	case machineApprovalRequired
+	case keyExpired
 	case sshHostKeyUnwritable
 	case sshHostKeyMalformed
 	case noPeer
@@ -87,6 +88,7 @@ enum DemoFailure: Error, CustomStringConvertible, Sendable {
 			"The control plane requested interactive authorization; this demo uses auth keys only."
 		case .machineApprovalRequired:
 			"A tailnet administrator must approve this device before it can reach peers."
+		case .keyExpired: "The node key expired. Extend it in the admin console, or restart to register a new key."
 		case .sshHostKeyUnwritable: "The SSH host-key file could not be created in the state directory."
 		case .sshHostKeyMalformed: "The SSH host-key file must contain exactly 64 hexadecimal digits."
 		case .noPeer: "No peer server is configured; start this server with --peer."

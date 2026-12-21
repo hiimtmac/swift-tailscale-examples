@@ -16,7 +16,7 @@ The current build passes live demo acceptance and is 23.68 MB after stripping de
 
 ## Build from source
 
-Use Swift 6.4.3, its matching official Wasm SDK, and Node/npm. Run `make wasm-sdk` in `../swift-tailscale-browser` (or `../swift-tailscale`) once: it downloads the 6.4.3 Wasm SDK from swift.org, verifies its checksum and places it in `../swift-tailscale/.build/embedded-sdk`. Despite the directory name, this demo selects ordinary Wasm, not Embedded. The same Wasm build command applies on Linux and macOS, using host-native Swift tools and a fresh local build cache. Debug stripping is optional and requires `llvm-objcopy` on PATH; omit the three stripping commands if it is unavailable.
+Use Swift 6.4.4, its matching official Wasm SDK, and Node/npm. Run `make wasm-sdk` in `../swift-tailscale-browser` (or `../swift-tailscale`) once: it downloads the 6.4.4 Wasm SDK from swift.org, verifies its checksum and places it in `../swift-tailscale/.build/embedded-sdk`. Despite the directory name, this demo selects ordinary Wasm, not Embedded. The same Wasm build command applies on Linux and macOS, using host-native Swift tools and a fresh local build cache. Debug stripping is optional and requires `llvm-objcopy` on PATH; omit the three stripping commands if it is unavailable.
 
 The consumer's `Package.swift` selects the reviewed Wasm providers:
 
@@ -36,7 +36,7 @@ The public [mirror setup guide](../../swift-tailscale-browser/Sources/TailscaleB
 ```sh
 wasm_package=(swift package --package-path wasm
   --scratch-path "$PWD/.build/wasm-networking/build"
-  --swift-sdks-path "$PWD/../swift-tailscale/.build/embedded-sdk" --swift-sdk swift-6.4.3-RELEASE_wasm
+  --swift-sdks-path "$PWD/../swift-tailscale/.build/embedded-sdk" --swift-sdk swift-6.4.4-RELEASE_wasm
   --disable-experimental-prebuilts -Xcxx -fno-exceptions)
 "${wasm_package[@]}" config set-mirror \
   --original https://github.com/apple/swift-nio-ssl.git \
@@ -52,7 +52,7 @@ npm ci --prefix wasm/Package --ignore-scripts --no-audit --no-fund
 python3 -m http.server 8080 --bind 127.0.0.1 --directory wasm
 ```
 
-On macOS, SwiftPM sandboxes plugins, so the `js` step also needs `--allow-writing-to-directory "$PWD/wasm/Package"` before `js`, and the swift.org 6.4.3 toolchain, because the Wasm SDK must match the compiler version and Xcode ships Swift 6.4.2. This build passed the Safari demo acceptance with Swift 6.4.1 and packages on macOS with Swift 6.4.3.
+On macOS, SwiftPM sandboxes plugins, so the `js` step also needs `--allow-writing-to-directory "$PWD/wasm/Package"` before `js`, and the swift.org 6.4.4 toolchain, because the Wasm SDK must match the compiler version and Xcode ships Swift 6.4.2. This build passed the Safari demo acceptance with Swift 6.4.1 and packages on macOS with Swift 6.4.3.
 
 For subsequent source edits, keep the exact pins and consumer mirrors and rerun the `js` command, optional stripping and npm steps. Packaging replaces the output directory, so reinstall the pinned npm runtime after every package build.
 

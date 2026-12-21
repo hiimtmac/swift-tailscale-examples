@@ -40,6 +40,7 @@ struct ClientSession: Sendable {
 				case .authorized: break
 				case .interactiveRequired(url: _): throw ClientFailure.interactiveAuthorizationRequired
 				case .machineApprovalRequired: throw ClientFailure.machineApprovalRequired
+				case .keyExpired: throw ClientFailure.keyExpired
 				}
 				_ = try await node.ipv4Address()
 				var configuration = HTTPClient.Configuration()
