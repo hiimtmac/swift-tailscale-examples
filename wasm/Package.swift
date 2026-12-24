@@ -10,7 +10,7 @@ let package = Package(
 		.package(url: "https://github.com/apple/swift-nio.git", from: "2.106.0"),
 		.package(
 			url: "https://github.com/hiimtmac/swift-nio-ssl.git",
-			revision: "a2634efc91f6cf18f31a2c1360ed1534a9384994"
+			revision: "db0d6b8548778ec0662d0a520449be95b9c08939"
 		),
 		.package(
 			url: "https://github.com/elementary-swift/elementary-ui",

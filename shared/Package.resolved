@@ -1,5 +1,5 @@
 {
-  "originHash" : "e14c879d2f2a88b414d5c8a18d392a15d0688a2b4fc40c91f6d76b07d2f4e929",
+  "originHash" : "f63faa9e73f3c870dd6150262bfc70ca5ec67aeb8f658d8540863474c8454d35",
   "pins" : [
     {
       "identity" : "grpc-swift-2",
@@ -168,7 +168,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-nio-ssh.git",
       "state" : {
-        "revision" : "3b88313967cc8ee318a510547c863ae5feaa3025"
+        "revision" : "ab8ee3544426f1b741a7b7026f165028a62112b4"
       }
     },
     {
@@ -212,8 +212,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-serialization.git",
       "state" : {
-        "revision" : "0d7422639e66cdf974bcfc39ed7fa4b4b59c3e72",
-        "version" : "0.1.7"
+        "revision" : "347f4ffe7c3e7626bac8c6420b61c0a73bc0dd98",
+        "version" : "0.1.8"
       }
     },
     {
@@ -249,7 +249,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
         "branch" : "main",
-        "revision" : "c5d619a90e2bd5b703844ef9de96f22b71cbd45d"
+        "revision" : "35b85027bb062396cfbaa3e15b394322f3074a69"
       }
     },
     {
@@ -258,7 +258,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-grpc.git",
       "state" : {
         "branch" : "main",
-        "revision" : "eaf9d4d4e6ca44f40862314e2e39906ccb7da979"
+        "revision" : "5d262f8b0cd8feb85ee86454153b6f435efbb230"
       }
     },
     {
@@ -267,7 +267,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git",
       "state" : {
         "branch" : "main",
-        "revision" : "03de66d4d838a468b35fd78a72b09611412a1ee2"
+        "revision" : "a1415321f0e4935d84a516d717f03e16a4bbdce6"
       }
     },
     {
@@ -276,7 +276,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-ssh.git",
       "state" : {
         "branch" : "main",
-        "revision" : "231ac2da97013986cbb6b7a8cb499972a4d50bce"
+        "revision" : "65da3108be8facd2d4af8765a3604cc286034aaf"
       }
     }
   ],

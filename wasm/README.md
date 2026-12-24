@@ -23,7 +23,7 @@ The consumer's `Package.swift` selects the reviewed Wasm providers:
 | Provider | Requirement |
 | --- | --- |
 | `apple/swift-nio` | `from: "2.106.0"` (2.105.3 added the WASI guard; 2.106.0 is the security floor, and the lockfile pins it) |
-| `hiimtmac/swift-nio-ssl` | revision `a2634efc91f6cf18f31a2c1360ed1534a9384994` |
+| `hiimtmac/swift-nio-ssl` | revision `db0d6b8548778ec0662d0a520449be95b9c08939` |
 
 This demo follows the browser adapter's `main` because it is developed together with the adapter, and its tracked `Package.resolved` records the adapter and fork revisions that were tested together. An application should not copy that requirement: as the [browser README](../../swift-tailscale-browser/README.md#pin-a-revision) explains, pin the adapter to the exact revision you tested, with the provider pins from that revision, and move them together. Updating this demo's lockfile can separate the pair, so resolve only together with a fork pin change.
 

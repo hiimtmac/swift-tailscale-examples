@@ -1,5 +1,5 @@
 {
-  "originHash" : "7f6954d5b099210af8790e793cfd8e303a435d32ec8f77b0a47281e442e4f1b7",
+  "originHash" : "f701a8c684f7273c4a38700c50048ff1252cd049fb795c1e0afb87928965ac5c",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -158,7 +158,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swift-server/swift-http-server.git",
       "state" : {
-        "revision" : "30ec52ba4bba98200f91ffc6c2ccd6d1c21055b9"
+        "revision" : "b7247c0e0ab160d9e36e8ad992d7c67d571fe4e2"
       }
     },
     {
@@ -229,7 +229,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-nio-ssh.git",
       "state" : {
-        "revision" : "3b88313967cc8ee318a510547c863ae5feaa3025"
+        "revision" : "ab8ee3544426f1b741a7b7026f165028a62112b4"
       }
     },
     {
@@ -273,8 +273,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-serialization.git",
       "state" : {
-        "revision" : "0d7422639e66cdf974bcfc39ed7fa4b4b59c3e72",
-        "version" : "0.1.7"
+        "revision" : "347f4ffe7c3e7626bac8c6420b61c0a73bc0dd98",
+        "version" : "0.1.8"
       }
     },
     {
@@ -319,7 +319,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
         "branch" : "main",
-        "revision" : "c5d619a90e2bd5b703844ef9de96f22b71cbd45d"
+        "revision" : "35b85027bb062396cfbaa3e15b394322f3074a69"
       }
     },
     {
@@ -328,7 +328,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-grpc.git",
       "state" : {
         "branch" : "main",
-        "revision" : "eaf9d4d4e6ca44f40862314e2e39906ccb7da979"
+        "revision" : "5d262f8b0cd8feb85ee86454153b6f435efbb230"
       }
     },
     {
@@ -337,7 +337,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git",
       "state" : {
         "branch" : "main",
-        "revision" : "03de66d4d838a468b35fd78a72b09611412a1ee2"
+        "revision" : "a1415321f0e4935d84a516d717f03e16a4bbdce6"
       }
     },
     {
@@ -346,7 +346,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-ssh.git",
       "state" : {
         "branch" : "main",
-        "revision" : "231ac2da97013986cbb6b7a8cb499972a4d50bce"
+        "revision" : "65da3108be8facd2d4af8765a3604cc286034aaf"
       }
     },
     {
@@ -354,7 +354,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-tailscale-vapor.git",
       "state" : {
-        "revision" : "fb56717d13d0c972a496c1799fba0095068419aa"
+        "revision" : "418e6e8239a5bb58711270045515a254deb86a05"
       }
     },
     {
@@ -362,7 +362,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/vapor/vapor.git",
       "state" : {
-        "revision" : "d18c41f08ca0b902b21858315f6e0ae0710255c2"
+        "revision" : "de53fdb56fea461467e78601bf9ec08fed6b4415"
       }
     }
   ],
