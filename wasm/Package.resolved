@@ -122,7 +122,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-nio-ssl.git",
       "state" : {
-        "revision" : "db0d6b8548778ec0662d0a520449be95b9c08939"
+        "revision" : "2c4d29605486ae53bfb484fcd19623b12e861d75"
       }
     },
     {

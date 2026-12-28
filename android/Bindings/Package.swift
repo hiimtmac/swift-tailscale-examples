@@ -1,4 +1,6 @@
 // swift-tools-version: 6.4
+// swift-format-ignore-file
+
 import PackageDescription
 
 let languageSettings: [SwiftSetting] = [
@@ -35,10 +37,7 @@ let package = Package(
 	platforms: [.macOS(.v26)],
 	products: [.library(name: "TailnetDemoJNI", type: .dynamic, targets: ["TailnetDemoJNI"])],
 	dependencies: [
-		.package(
-			url: "https://github.com/swiftlang/swift-java.git",
-			revision: "e673bb0dcd35a7a65719899da1ed336d7204d811"
-		)
+		.package(url: "https://github.com/swiftlang/swift-java.git", revision: "e673bb0dcd35a7a65719899da1ed336d7204d811")
 	],
 	targets: [
 		.target(

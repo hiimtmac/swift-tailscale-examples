@@ -19,7 +19,7 @@ let package = Package(
 		.library(name: "TailnetDemoCore", type: .dynamic, targets: ["TailnetDemoCore"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", branch: "main")
+		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", .upToNextMinor(from: "0.1.0"))
 	],
 	targets: [
 		.target(

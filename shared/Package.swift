@@ -1,4 +1,5 @@
 // swift-tools-version: 6.4
+// swift-format-ignore-file
 
 import PackageDescription
 
@@ -20,10 +21,10 @@ let package = Package(
 	platforms: [.macOS(.v27)],
 	products: [.library(name: "TailnetDemoSupport", targets: ["TailnetDemoSupport"])],
 	dependencies: [
-		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", branch: "main"),
-		.package(url: "https://github.com/hiimtmac/swift-tailscale-grpc.git", branch: "main"),
+		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", .upToNextMinor(from: "0.1.0")),
+		.package(url: "https://github.com/hiimtmac/swift-tailscale-grpc.git", .upToNextMinor(from: "0.1.0")),
 		.package(url: "https://github.com/hiimtmac/swift-tailscale-ssh.git", branch: "main"),
-		.package(url: "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git", branch: "main"),
+		.package(url: "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git", .upToNextMinor(from: "0.1.0")),
 		.package(url: "https://github.com/apple/swift-argument-parser.git", exact: "1.8.2"),
 		.package(url: "https://github.com/grpc/grpc-swift-2.git", exact: "2.4.4"),
 		.package(url: "https://github.com/grpc/grpc-swift-nio-transport.git", exact: "2.13.3"),
@@ -33,10 +34,7 @@ let package = Package(
 		.package(url: "https://github.com/apple/swift-log.git", exact: "1.18.0"),
 		.package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.1"),
 		.package(url: "https://github.com/apple/swift-nio-ssl.git", exact: "2.39.1"),
-		.package(
-			url: "https://github.com/hiimtmac/swift-nio-ssh.git",
-			revision: "ab8ee3544426f1b741a7b7026f165028a62112b4"
-		),
+		.package(url: "https://github.com/hiimtmac/swift-nio-ssh.git", revision: "b5ec5b2a4de9293e4076c0df8c6d026d15508ed3"),
 		.package(url: "https://github.com/apple/swift-crypto.git", exact: "5.1.2"),
 	],
 	targets: [

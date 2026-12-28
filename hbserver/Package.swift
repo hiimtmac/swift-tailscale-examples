@@ -1,4 +1,5 @@
 // swift-tools-version: 6.4
+// swift-format-ignore-file
 
 import PackageDescription
 
@@ -18,15 +19,11 @@ let package = Package(
 	platforms: [.macOS(.v27)],
 	products: [.executable(name: "tailnet-demo-server", targets: ["TailnetDemoHB"])],
 	dependencies: [
-		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", branch: "main"),
-		.package(url: "https://github.com/hiimtmac/swift-tailscale-hummingbird.git", branch: "main"),
+		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", .upToNextMinor(from: "0.1.0")),
+		.package(url: "https://github.com/hiimtmac/swift-tailscale-hummingbird.git", .upToNextMinor(from: "0.1.0")),
 		.package(url: "https://github.com/apple/swift-argument-parser.git", exact: "1.8.2"),
 		.package(name: "TailnetDemoSupport", path: "../shared"),
-		.package(
-			url: "https://github.com/hummingbird-project/hummingbird.git",
-			from: "2.30.0",
-			traits: []
-		),
+		.package(url: "https://github.com/hummingbird-project/hummingbird.git", from: "2.30.0", traits: []),
 		.package(url: "https://github.com/swift-server/swift-service-lifecycle.git", exact: "2.13.0"),
 		.package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.1"),
 	],

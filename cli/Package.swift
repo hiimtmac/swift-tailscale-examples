@@ -1,4 +1,5 @@
 // swift-tools-version: 6.4
+// swift-format-ignore-file
 
 import PackageDescription
 
@@ -18,9 +19,9 @@ let package = Package(
 	platforms: [.macOS(.v27)],
 	products: [.executable(name: "tailnet-demo-cli", targets: ["TailnetDemoCLI"])],
 	dependencies: [
-		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", branch: "main"),
-		.package(url: "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git", branch: "main"),
-		.package(url: "https://github.com/hiimtmac/swift-tailscale-async-http-client.git", branch: "main"),
+		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", .upToNextMinor(from: "0.1.0")),
+		.package(url: "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git", .upToNextMinor(from: "0.1.0")),
+		.package(url: "https://github.com/hiimtmac/swift-tailscale-async-http-client.git", .upToNextMinor(from: "0.1.0")),
 		.package(url: "https://github.com/apple/swift-argument-parser.git", exact: "1.8.2"),
 		.package(url: "https://github.com/swift-server/async-http-client.git", exact: "1.37.0"),
 		.package(url: "https://github.com/swift-server/swift-service-lifecycle.git", exact: "2.13.0"),

@@ -18,7 +18,7 @@ let package = Package(
 	platforms: [.macOS(.v27)],
 	products: [.executable(name: "tailcat-pipe", targets: ["TailcatPipe"])],
 	dependencies: [
-		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", branch: "main"),
+		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", .upToNextMinor(from: "0.1.0")),
 		.package(url: "https://github.com/apple/swift-argument-parser.git", exact: "1.8.2"),
 		.package(url: "https://github.com/apple/swift-nio.git", exact: "2.106.1"),
 	],
