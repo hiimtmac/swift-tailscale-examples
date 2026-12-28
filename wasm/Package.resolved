@@ -1,5 +1,5 @@
 {
-  "originHash" : "bc384f8a910ebccfbee6a3b31a3a1c4a68f7061485d883e2fb0c49312e700bd5",
+  "originHash" : "8cc7d75d4a1caf8ab5b53f91130052986887666cd52b67195e1365343e2b6b0a",
   "pins" : [
     {
       "identity" : "elementary",
@@ -157,8 +157,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "9b155227ec4fa4dca578a4913f21d24370048818"
+        "revision" : "294c4e1b29673cb42595c121ade928d152045d68",
+        "version" : "0.1.0"
       }
     },
     {
@@ -167,7 +167,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-browser.git",
       "state" : {
         "branch" : "main",
-        "revision" : "70fab486cf1191730e9ab3a89576139cbd3e52ee"
+        "revision" : "9fb0bfea5e749e2dc8950cc1e08669763892c963"
       }
     }
   ],

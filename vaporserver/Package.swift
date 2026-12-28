@@ -21,7 +21,7 @@ let package = Package(
 	dependencies: [
 		.package(url: "https://github.com/hiimtmac/swift-tailscale.git", .upToNextMinor(from: "0.1.0")),
 		// Pinned with the Vapor forks below; see that adapter's README.
-		.package(url: "https://github.com/hiimtmac/swift-tailscale-vapor.git", revision: "6df63c17663e936b3b15a5e57c73252df9ede972"),
+		.package(url: "https://github.com/hiimtmac/swift-tailscale-vapor.git", revision: "d32fa101537d0f8589f6802433655f121258f97c"),
 		.package(url: "https://github.com/apple/swift-argument-parser.git", exact: "1.8.2"),
 		.package(name: "TailnetDemoSupport", path: "../shared"),
 		// Reviewed forks until the upstream changes are released; .swiftpm/configuration/mirrors.json

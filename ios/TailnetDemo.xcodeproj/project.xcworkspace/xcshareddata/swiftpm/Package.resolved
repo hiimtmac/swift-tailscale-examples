@@ -1,5 +1,5 @@
 {
-  "originHash" : "c465810b4f1f26e273edd5a62fc49c112437ecce2d20a317edd670cee4ba7cd5",
+  "originHash" : "9774a6e171ee61b5efed8624dbb72ed347f0043e368b39c6dc23bc6c257347e7",
   "pins" : [
     {
       "identity" : "swift-asn1",
@@ -132,8 +132,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "9b155227ec4fa4dca578a4913f21d24370048818"
+        "revision" : "294c4e1b29673cb42595c121ade928d152045d68",
+        "version" : "0.1.0"
       }
     }
   ],

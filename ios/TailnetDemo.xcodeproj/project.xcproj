@@ -16,7 +16,7 @@
       "kind": "remote",
       "repository": "https://github.com/hiimtmac/swift-tailscale.git",
       "version": {
-        "branch": "main",
+        "up-to-next-minor-version": "0.1.0",
       },
     }, {
       "kind": "local",

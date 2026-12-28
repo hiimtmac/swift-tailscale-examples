@@ -1,5 +1,5 @@
 {
-  "originHash" : "03cb52e115308b68efb81daf5cf51e6ccf6e1582aaf5837d3f4e3480617385c8",
+  "originHash" : "532c4e4773e3c57bf09e8bee9c9009f4c2d8b7d6b7325e561dd5f225227cb804",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -240,8 +240,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "9b155227ec4fa4dca578a4913f21d24370048818"
+        "revision" : "294c4e1b29673cb42595c121ade928d152045d68",
+        "version" : "0.1.0"
       }
     },
     {
@@ -249,8 +249,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-tailscale-async-http-client.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "335cb242d901ddc21656b321575f0b99038b5845"
+        "revision" : "453448afc24b2bfa9cdfd5a30aa2222c1a5c3a82",
+        "version" : "0.1.0"
       }
     },
     {
@@ -258,8 +258,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "a1415321f0e4935d84a516d717f03e16a4bbdce6"
+        "revision" : "e1168e2fcbeade1559a1d556f4a79016ec1447f5",
+        "version" : "0.1.0"
       }
     }
   ],

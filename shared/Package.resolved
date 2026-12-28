@@ -1,5 +1,5 @@
 {
-  "originHash" : "f63faa9e73f3c870dd6150262bfc70ca5ec67aeb8f658d8540863474c8454d35",
+  "originHash" : "bab30f06e6f5b6a5b793eb9e4152e3e800d96995004dc42c041646a57b9f99c6",
   "pins" : [
     {
       "identity" : "grpc-swift-2",
@@ -248,8 +248,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "9b155227ec4fa4dca578a4913f21d24370048818"
+        "revision" : "294c4e1b29673cb42595c121ade928d152045d68",
+        "version" : "0.1.0"
       }
     },
     {
@@ -257,8 +257,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-tailscale-grpc.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "15c2df076f3339bdb95f4b8df1bd6e46ff963ffb"
+        "revision" : "3790299ffe80ac5483908acb5d35434dd070b4ec",
+        "version" : "0.1.0"
       }
     },
     {
@@ -266,8 +266,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hiimtmac/swift-tailscale-service-lifecycle.git",
       "state" : {
-        "branch" : "main",
-        "revision" : "a1415321f0e4935d84a516d717f03e16a4bbdce6"
+        "revision" : "e1168e2fcbeade1559a1d556f4a79016ec1447f5",
+        "version" : "0.1.0"
       }
     },
     {
@@ -276,7 +276,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-ssh.git",
       "state" : {
         "branch" : "main",
-        "revision" : "456ecdd33cbef41b2a72e5c1b5cde94b2461568d"
+        "revision" : "9948246fcbf08fb999e1ad95e53a00237b68f6bd"
       }
     }
   ],
