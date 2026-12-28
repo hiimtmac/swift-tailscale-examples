@@ -241,7 +241,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
         "branch" : "main",
-        "revision" : "35b85027bb062396cfbaa3e15b394322f3074a69"
+        "revision" : "9b155227ec4fa4dca578a4913f21d24370048818"
       }
     },
     {
@@ -250,7 +250,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-async-http-client.git",
       "state" : {
         "branch" : "main",
-        "revision" : "21dcd7365cec244e42a72a7b4aba78e3b59058a8"
+        "revision" : "335cb242d901ddc21656b321575f0b99038b5845"
       }
     },
     {

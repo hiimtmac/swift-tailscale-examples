@@ -1,6 +1,6 @@
 # Browser tailnet example
 
-This demo uses ElementaryUI and the adapter package's `TailscaleBrowser` product from `../swift-tailscale-browser`. It connects to one exact `.ts.net` peer and POSTs to its verified HTTPS `/api/count` endpoint. Enter an auth key for initial enrollment; subsequent connections can leave the key empty. The auth field is cleared when connecting. localStorage preserves the node identity, not the auth key. Use the same browser origin/port to retain that identity.
+This demo uses ElementaryUI and the adapter package's `TailscaleBrowser` product from `swift-tailscale-browser`. It connects to one exact `.ts.net` peer and POSTs to its verified HTTPS `/api/count` endpoint. Enter an auth key for initial enrollment; subsequent connections can leave the key empty. The auth field is cleared when connecting. localStorage preserves the node identity, not the auth key. Use the same browser origin/port to retain that identity.
 
 The optional control server field selects a self-hosted server such as Headscale; leave it empty for Tailscale. That server must allow this page's origin through CORS and serve browser-trusted HTTPS/WSS for control and relays. If the server asks for an interactive login, the page shows the login link; approve the node there and connect again. **Forget identity** deletes the saved node identity so the next connection enrolls anew, for example after the node was removed.
 

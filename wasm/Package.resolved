@@ -158,7 +158,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
         "branch" : "main",
-        "revision" : "35b85027bb062396cfbaa3e15b394322f3074a69"
+        "revision" : "9b155227ec4fa4dca578a4913f21d24370048818"
       }
     },
     {
@@ -167,7 +167,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-browser.git",
       "state" : {
         "branch" : "main",
-        "revision" : "01eb1acbdae11cfe1648597460cc598b5a877865"
+        "revision" : "70fab486cf1191730e9ab3a89576139cbd3e52ee"
       }
     }
   ],

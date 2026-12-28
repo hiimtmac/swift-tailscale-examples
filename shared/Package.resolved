@@ -249,7 +249,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale.git",
       "state" : {
         "branch" : "main",
-        "revision" : "35b85027bb062396cfbaa3e15b394322f3074a69"
+        "revision" : "9b155227ec4fa4dca578a4913f21d24370048818"
       }
     },
     {
@@ -258,7 +258,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-grpc.git",
       "state" : {
         "branch" : "main",
-        "revision" : "5d262f8b0cd8feb85ee86454153b6f435efbb230"
+        "revision" : "15c2df076f3339bdb95f4b8df1bd6e46ff963ffb"
       }
     },
     {
@@ -276,7 +276,7 @@
       "location" : "https://github.com/hiimtmac/swift-tailscale-ssh.git",
       "state" : {
         "branch" : "main",
-        "revision" : "65da3108be8facd2d4af8765a3604cc286034aaf"
+        "revision" : "456ecdd33cbef41b2a72e5c1b5cde94b2461568d"
       }
     }
   ],
